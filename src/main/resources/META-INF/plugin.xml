@@ -1,0 +1,23 @@
+<idea-plugin>
+    <id>com.miconvert.assetpreview</id>
+    <name>MiConvert Asset Preview</name>
+    <vendor email="support@miconvert.com" url="https://miconvert.com">MiConvert</vendor>
+
+    <description><![CDATA[
+    <p>Preview image assets and colors directly in your code editor on hover.</p>
+    <ul>
+        <li>🖼️ Hover over image paths (.png, .jpg, .webp, .svg, .gif) to see a thumbnail preview</li>
+        <li>🎨 Hover over HEX color codes (#FFFFFF, #FFF) to see a color swatch</li>
+        <li>📦 Hover over Base64 image strings to see decoded previews</li>
+        <li>🚨 Get smart warnings for large files with one-click optimization via MiConvert</li>
+    </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <lang.documentationProvider
+                implementation="com.miconvert.assetpreview.AssetPreviewDocumentationProvider"
+                order="first"/>
+    </extensions>
+</idea-plugin>
