@@ -1,4 +1,4 @@
-<idea-plugin>
+<idea-plugin url="https://miconvert.com">
     <id>com.miconvert.assetpreview</id>
     <name>MiConvert Asset Preview</name>
     <vendor email="support@miconvert.com" url="https://miconvert.com">MiConvert</vendor>
