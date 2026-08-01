@@ -1,7 +1,7 @@
-<idea-plugin url="https://miconvert.com">
+<idea-plugin url="https://miconvert.com?utm_source=jetbrains&amp;utm_medium=listing&amp;utm_campaign=jetbrains-asset-preview">
     <id>com.miconvert.assetpreview</id>
     <name>MiConvert Asset Preview</name>
-    <vendor email="support@miconvert.com" url="https://miconvert.com">MiConvert</vendor>
+    <vendor email="support@miconvert.com" url="https://miconvert.com?utm_source=jetbrains&amp;utm_medium=listing&amp;utm_campaign=jetbrains-asset-preview">MiConvert</vendor>
 
     <description><![CDATA[
     <p>Preview image assets and colors directly in your code editor on hover.</p>

@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://miconvert.com">🌐 MiConvert.com</a> •
-  <a href="https://miconvert.com/en/convert-to-webp">⚡ Optimize Images</a> •
+  <a href="https://miconvert.com?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview">🌐 MiConvert.com</a> •
+  <a href="https://miconvert.com/en/image-converters?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview">⚡ Optimize Images</a> •
   <a href="https://plugins.jetbrains.com">📦 JetBrains Marketplace</a>
 </p>
 
@@ -42,7 +42,7 @@ Hover over Base64-encoded image strings to see the decoded image preview.
 ```
 
 ### 🚨 Smart Large File Detection
-When an image exceeds **500KB**, the plugin shows a warning with a **one-click optimization link** to [MiConvert.com](https://miconvert.com) — convert to WebP for dramatically smaller file sizes.
+When an image exceeds **500KB**, the plugin shows a warning with a **one-click optimization link** to [MiConvert.com](https://miconvert.com?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) — convert to WebP for dramatically smaller file sizes.
 
 ```
 🚨 Large file detected (1.2 MB)
@@ -68,11 +68,11 @@ When an image exceeds **500KB**, the plugin shows a warning with a **one-click o
 
 | Format | Preview | Optimization Link |
 |---|---|---|
-| `.png` | ✅ Thumbnail | [png-to-webp](https://miconvert.com/en/png-to-webp) |
-| `.jpg` / `.jpeg` | ✅ Thumbnail | [jpg-to-webp](https://miconvert.com/en/jpg-to-webp) |
-| `.webp` | ✅ Thumbnail (TwelveMonkeys) | [convert-to-webp](https://miconvert.com/en/convert-to-webp) |
-| `.svg` | ✅ Rasterized preview (JSVG) | [convert-to-webp](https://miconvert.com/en/convert-to-webp) |
-| `.gif` | ✅ First frame | [gif-to-webp](https://miconvert.com/en/gif-to-webp) |
+| `.png` | ✅ Thumbnail | [png-to-webp](https://miconvert.com/en/png-to-webp?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) |
+| `.jpg` / `.jpeg` | ✅ Thumbnail | [jpg-to-webp](https://miconvert.com/en/jpg-to-webp?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) |
+| `.webp` | ✅ Thumbnail (TwelveMonkeys) | [webp-to-png](https://miconvert.com/en/webp-to-png?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) |
+| `.svg` | ✅ Rasterized preview (JSVG) | [webp-to-png](https://miconvert.com/en/webp-to-png?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) |
+| `.gif` | ✅ First frame | [gif-to-webp](https://miconvert.com/en/gif-to-webp?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) |
 | HEX Colors | ✅ Color swatch | — |
 | Base64 Images | ✅ Decoded preview | — |
 
@@ -114,10 +114,10 @@ This plugin is part of the **MiConvert** family of developer tools:
 
 | Product | Description | Link |
 |---|---|---|
-| 🌐 **MiConvert Web** | Free online file converter | [miconvert.com](https://miconvert.com) |
-| 🖼️ **Image Converters** | PNG, JPG, WebP, HEIC, SVG, GIF | [Image Tools](https://miconvert.com/en/image-converters) |
-| 🎬 **Video Converters** | MP4, MOV, AVI, MKV, WebM | [Video Tools](https://miconvert.com/en/video-converters) |
-| 📄 **PDF Tools** | Merge, compress, convert | [PDF Tools](https://miconvert.com/en/pdf-tools) |
+| 🌐 **MiConvert Web** | Free online file converter | [miconvert.com](https://miconvert.com?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) |
+| 🖼️ **Image Converters** | PNG, JPG, WebP, HEIC, SVG, GIF | [Image Tools](https://miconvert.com/en/image-converters?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) |
+| 🎬 **Video Converters** | MP4, MOV, AVI, MKV, WebM | [Video Tools](https://miconvert.com/en/video-converters?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) |
+| 📄 **PDF Tools** | Merge, compress, convert | [PDF Tools](https://miconvert.com/en/pdf-tools?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview) |
 | 🧩 **Browser Extensions** | Quick convert from toolbar | Chrome, Firefox, Edge, Opera |
 | 🖥️ **Desktop App** | Bulk offline conversion | Electron + Sharp |
 | **🔌 IDE Plugin** | **This project!** | JetBrains Marketplace |
@@ -131,5 +131,5 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://miconvert.com">MiConvert</a>
+  Made with ❤️ by <a href="https://miconvert.com?utm_source=jetbrains&utm_medium=readme&utm_campaign=jetbrains-asset-preview">MiConvert</a>
 </p>
